@@ -5,6 +5,6 @@
   Для теста можно переопределить без правки файла: https://сайт/?api=https://адрес-api
 */
 window.ASCEND_CONFIG = {
-  API_URL: "",
+  API_URL: "https://acsend.bothost.tech",
   VERSION: "2.0",
 };
